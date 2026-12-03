@@ -1,5 +1,10 @@
 ## Amma
 
+> **Amma has moved to [mooniak/amma-font](https://github.com/mooniak/amma-font).** Development, the font
+> source (the 2020 redesign, OFL 1.1) and releases are there. This repository is archived; the
+> website below keeps working.
+
+
 ### A typeface combining the Sinhala and Tamil letters.
 ### සිංහල හා දෙමල අක්ෂර දෙමුහුම
 ### த் எழுத்துரு இடையேயான தொடர்புகள்
